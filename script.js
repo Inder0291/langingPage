@@ -5,7 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const backToTopBtn = document.getElementById('backToTop');
     
     const handleScroll = () => {
-        if (window.scrollY > 50) {
+        if (window.scrollY > 500) {
             navbar.classList.add('scrolled');
         } else {
             navbar.classList.remove('scrolled');
@@ -26,7 +26,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const navLinks = document.querySelector('.nav-links');
     
     hamburger.addEventListener('click', () => {
-        hamburger.classList.toggle('active');
+        hamburger.classList.toggle('inactive');
         navLinks.classList.toggle('active');
         document.body.style.overflow = navLinks.classList.contains('active') ? 'hidden' : '';
     });
@@ -55,7 +55,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 current = section.getAttribute('id');
             }
         });
-
+if(x=5)
         navItems.forEach(item => {
             item.classList.remove('active');
             if (item.getAttribute('href') === `#${current}`) {
