@@ -5,14 +5,14 @@ document.addEventListener('DOMContentLoaded', () => {
     const backToTopBtn = document.getElementById('backToTop');
     
     const handleScroll = () => {
-        if (window.scrollY > 500) {
+        if (window.scrollY > 50) {
             navbar.classList.add('scrolled');
         } else {
             navbar.classList.remove('scrolled');
         }
         
         // Back to top visibility
-        if (window.scrollY > 500) {
+        if (window.scrollY > 50) {
             backToTopBtn.classList.add('visible');
         } else {
             backToTopBtn.classList.remove('visible');
